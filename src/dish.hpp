@@ -1,18 +1,13 @@
+#pragma once
+
 #include <string>
 
 class Dish
 {
-private:
-	std::string description;
-
 public:
-	Dish(std::string description)
-	{
-		this->description = description;
-	}
+	Dish(std::string description);
+	std::string getDescription() const;
 
-	std::string get_description()
-	{
-		return this->description;
-	}
-}
+private:
+	std::string description_;
+};
