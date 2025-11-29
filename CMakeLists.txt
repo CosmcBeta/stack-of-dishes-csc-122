@@ -4,6 +4,7 @@ project(a_stack_of_dishes)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 
 Include(FetchContent)
 
