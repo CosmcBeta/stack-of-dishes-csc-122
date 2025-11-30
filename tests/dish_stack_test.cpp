@@ -1,4 +1,4 @@
-#include "../src/hello.hpp"
+#include "../src/dish_stack.hpp"
 
 #include <catch2/benchmark/catch_benchmark.hpp>
 #include <catch2/benchmark/catch_constructor.hpp>
@@ -7,5 +7,5 @@
 
 TEST_CASE("it returns Hello World")
 {
-	REQUIRE(hello() == "Hello World!");
+	// REQUIRE(hello() == "Hello World!");
 }

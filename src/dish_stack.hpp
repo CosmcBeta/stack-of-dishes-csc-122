@@ -2,16 +2,18 @@
 
 #include "dish.hpp"
 
+#include <array>
+
 class DishStack
 {
 public:
 	DishStack();
 	void push(const Dish& dish);
-	Dish pop() const;
+	Dish pop();
 	Dish peek() const;
 	int size() const;
 
 private:
-	Dish dishStack_[50];
+	std::array<Dish, 50> dishStack_;
 	int size_;
 };
